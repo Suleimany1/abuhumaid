@@ -1,0 +1,29 @@
+@import "tailwindcss" source("../");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --brand-blue: #0B3D91;
+  --brand-gold: #F4B400;
+  --brand-white: #FFFFFF;
+  --brand-dark: #222222;
+}
+
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: var(--brand-dark);
+  background: var(--brand-white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
